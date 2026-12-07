@@ -18,7 +18,19 @@ st.markdown("""
 }
 .hero h1 { color: white; margin: 0; font-size: 2.2rem; }
 .hero p { color: #BFE9E0; margin: 6px 0 0 0; }
-.stChatMessage { border-radius: 14px; }
+.stChatMessage { border-radius: 14px; } 
+[data-testid="stChatInput"] {
+    border: 1px solid #00D4AA !important;
+    border-radius: 14px !important;
+}
+[data-testid="stChatInput"]:focus-within {
+    border: 1px solid #00D4AA !important;
+    box-shadow: 0 0 0 1px #00D4AA !important;
+}
+[data-testid="stChatInput"] textarea:focus {
+    box-shadow: none !important;
+    outline: none !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
